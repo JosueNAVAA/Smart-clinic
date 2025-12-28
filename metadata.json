@@ -1,0 +1,8 @@
+{
+  "name": "SmartClinic AI Dashboard",
+  "description": "A professional medical dashboard with AI-driven analytics for predicting no-shows, triage prioritization, and consultation time optimization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
